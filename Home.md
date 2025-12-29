@@ -1,6 +1,7 @@
 Welcome to the avatars wiki!
 
 * Live Demo: https://joric.github.io/avatars/
+* Source code: https://github.com/joric/avatars/
 
 ![](https://github.com/identicons/joric.png)
 
