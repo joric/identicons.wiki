@@ -3,13 +3,17 @@ Welcome to the avatars wiki!
 * Live Demo: https://joric.github.io/avatars/
 * Source code: https://github.com/joric/avatars/
 
+## Examples
+
+### joric
+
 ![](https://github.com/identicons/joric.png)
 
 The picture above is an identicon for user "joric" with id 852547, see user id here https://api.github.com/users/joric
 
 Original size is 420x420 pixels. See [generate.py](https://github.com/joric/avatars/blob/main/generate.py) for details (image URL is https://github.com/identicons/joric.png).
 
-## wjhbr
+### wjhbr
 
 The popular competitive programming [meme](https://www.reddit.com/r/196/comments/zudu8i/competitive_programing_rule/)
 features user [whjbr](https://github.com/wjhbr/), but with a different (non-matching) github-like 5x5 avatar.
