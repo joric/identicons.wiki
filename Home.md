@@ -19,16 +19,12 @@ Original size is 420x420 pixels. See [generate.py](https://github.com/joric/avat
 
 Original size is 320x320 pixels (there are many sources, e.g. [stackoverflow](https://stackoverflow.com/questions/49103466/how-to-programmatically-determine-if-a-github-account-uses-the-default-profile-p), also see the original [meme](https://www.reddit.com/r/196/comments/zudu8i/competitive_programing_rule/)). 
 
-The popular competitive programming [meme](https://www.reddit.com/r/196/comments/zudu8i/competitive_programing_rule/)
-features user [whjbr](https://github.com/wjhbr/), but with a different (non-matching) github-like 5x5 avatar.
-I tried [bruteforcing](https://gist.github.com/joric/ecf4c6f3c6fe06bbe2cbfcf60d0f42ab) it
-and found id [260864](https://joric.github.io/avatars/#260864) but it seems deleted
-(neighbouring users [260863](https://api.github.com/user/260863), and [260865](https://api.github.com/user/260865) exist, both created 2010-04-30).
-I guess someone (perhaps [@hsluoyz](https://stackoverflow.com/questions/49103466/how-to-programmatically-determine-if-a-github-account-uses-the-default-profile-p) or [/u/yukiaddiction](https://www.reddit.com/r/196/comments/zudu8i/competitive_programing_rule/)) created a github user just for the avatar, and then deleted the user. There's also [@wjhbr](https://bugcrowd.com/h/wjhbr/) user on Bugcrowd.
-If you know the origin of this avatar, write me in the [issues](https://github.com/joric/avatars/issues) section.
-
 * Picture ID: https://joric.github.io/avatars/#260864
-* Bruteforcing script to find picture ID: https://gist.github.com/joric/ecf4c6f3c6fe06bbe2cbfcf60d0f42ab
+* API link: https://api.github.com/user/260864 (deleted, https://api.github.com/user/260865 exists, 2010-04-30)
+* GitHub user: https://github.com/wjhbr/ (id 54293946, created 2019-08-19, doesn't match)
+* Bruteforce script to find picture ID: https://gist.github.com/joric/ecf4c6f3c6fe06bbe2cbfcf60d0f42ab
+
+If you know the origin of this avatar, write me in the [issues](https://github.com/joric/avatars/issues) section.
 
 ## References
 
