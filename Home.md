@@ -17,7 +17,7 @@ Original size is 420x420 pixels. See [generate.py](https://github.com/joric/avat
 
 <img width="300" height="300" alt="frlIf" src="https://github.com/user-attachments/assets/347e3f2b-6ba6-4beb-80fa-ee4ce30276e5" />
 
-Original size is 320x320 pixels (there are many sources, e.g. [stackoverflow](https://stackoverflow.com/questions/49103466/how-to-programmatically-determine-if-a-github-account-uses-the-default-profile-p)). 
+Original size is 320x320 pixels (there are many sources, e.g. [stackoverflow](https://stackoverflow.com/questions/49103466/how-to-programmatically-determine-if-a-github-account-uses-the-default-profile-p) and the original [meme](https://www.reddit.com/r/196/comments/zudu8i/competitive_programing_rule/)). 
 
 The popular competitive programming [meme](https://www.reddit.com/r/196/comments/zudu8i/competitive_programing_rule/)
 features user [whjbr](https://github.com/wjhbr/), but with a different (non-matching) github-like 5x5 avatar.
