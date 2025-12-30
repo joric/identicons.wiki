@@ -24,7 +24,7 @@ Original size is 320x320 pixels (there are many sources, e.g. [stackoverflow](ht
 * GitHub user: https://github.com/wjhbr/ (id 54293946, created 2019-08-19, picture doesn't match)
 * Bruteforce script to find picture ID: https://gist.github.com/joric/ecf4c6f3c6fe06bbe2cbfcf60d0f42ab
 
-I guess someone created an account for the avatar and deleted it. If you know the origin of this picture, write me in the [issues](https://github.com/joric/avatars/issues) section.
+I guess someone created an account and deleted it. If you know the origin of this picture, write me in the [issues](https://github.com/joric/avatars/issues) section.
 
 ## References
 
