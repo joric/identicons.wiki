@@ -17,7 +17,7 @@ Original size is 420x420 pixels. See [generate.py](https://github.com/joric/avat
 
 <img width="300" height="300" alt="frlIf" src="https://github.com/user-attachments/assets/347e3f2b-6ba6-4beb-80fa-ee4ce30276e5" />
 
-Original size is 320x320 pixels (there are many sources, e.g. [stackoverflow](https://stackoverflow.com/questions/49103466/how-to-programmatically-determine-if-a-github-account-uses-the-default-profile-p)). Picture ID: https://joric.github.io/avatars/#260864
+Original size is 320x320 pixels (there are many sources, e.g. [stackoverflow](https://stackoverflow.com/questions/49103466/how-to-programmatically-determine-if-a-github-account-uses-the-default-profile-p)). 
 
 The popular competitive programming [meme](https://www.reddit.com/r/196/comments/zudu8i/competitive_programing_rule/)
 features user [whjbr](https://github.com/wjhbr/), but with a different (non-matching) github-like 5x5 avatar.
@@ -27,6 +27,7 @@ and found id [260864](https://joric.github.io/avatars/#260864) but it seems dele
 I guess someone (perhaps [@hsluoyz](https://stackoverflow.com/questions/49103466/how-to-programmatically-determine-if-a-github-account-uses-the-default-profile-p) or [/u/yukiaddiction](https://www.reddit.com/r/196/comments/zudu8i/competitive_programing_rule/)) created a github user just for the avatar, and then deleted the user. There's also [@wjhbr](https://bugcrowd.com/h/wjhbr/) user on Bugcrowd.
 If you know the origin of this avatar, write me in the [issues](https://github.com/joric/avatars/issues) section.
 
+* Picture ID: https://joric.github.io/avatars/#260864
 * Bruteforcing script to find picture ID: https://gist.github.com/joric/ecf4c6f3c6fe06bbe2cbfcf60d0f42ab
 
 ## References
