@@ -11,7 +11,7 @@ Welcome to the avatars wiki!
 
 The picture is an identicon for user "joric" with id 852547, see user id here https://api.github.com/users/joric
 
-* Original size is 420x420 pixels. See [generate.py](https://github.com/joric/avatars/blob/main/generate.py) for details (image URL is https://github.com/identicons/joric.png).
+* Original size is 420x420 pixels. See [generate.py](https://github.com/joric/identicons/blob/main/generate.py) for details (image URL is https://github.com/identicons/joric.png).
 
 ### wjhbr
 
@@ -19,12 +19,12 @@ The picture is an identicon for user "joric" with id 852547, see user id here ht
 
 User ID 260864. Original size is 320x320 pixels (there are many sources, e.g. [stackoverflow](https://stackoverflow.com/questions/49103466/how-to-programmatically-determine-if-a-github-account-uses-the-default-profile-p), also see the original [meme](https://www.reddit.com/r/196/comments/zudu8i/competitive_programing_rule/)).
 
-* Generator link: https://joric.github.io/avatars/#260864
+* Generator link: https://joric.github.io/identicons/#260864
 * GitHub API link: https://api.github.com/user/260864 (deleted, https://api.github.com/user/260865 exists, 2010-04-30)
 * Unrelated GitHub user: https://github.com/wjhbr/ (id 54293946, created 2019-08-19, picture doesn't match)
 * Bruteforce script to find picture ID: https://gist.github.com/joric/ecf4c6f3c6fe06bbe2cbfcf60d0f42ab
 
-I guess someone deleted an account, but saved the picture. If you know details, write me in the [issues](https://github.com/joric/avatars/issues) section.
+I guess someone deleted an account, but saved the picture. If you know details, write me in the [issues](https://github.com/joric/identicons/issues) section.
 
 ## References
 
