@@ -23,6 +23,7 @@ User ID 260864. Original size is 320x320 pixels (there are many sources, e.g. [s
 * GitHub API link: https://api.github.com/user/260864 (deleted, https://api.github.com/user/260865 exists, 2010-04-30)
 * Unrelated GitHub user: https://github.com/wjhbr/ (id 54293946, created 2019-08-19, picture doesn't match)
 * Bruteforce script to find picture ID: https://gist.github.com/joric/ecf4c6f3c6fe06bbe2cbfcf60d0f42ab
+* Original identicons script: https://github.com/joric/identicons/blob/main/generate.py
 
 I guess someone deleted an account, but saved the picture. If you know details, write me in the [issues](https://github.com/joric/identicons/issues) section.
 
