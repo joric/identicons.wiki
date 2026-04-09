@@ -26,6 +26,8 @@ User ID 260864. Original size is 320x320 pixels (there are many sources, e.g. [s
 
 I guess someone deleted an account, but saved the picture. If you know details, write me in the [issues](https://github.com/joric/identicons/issues) section.
 
+Github identicons are only 15 bits (5 rows, 3 mirrored columns), so there are only 32768. Still too much to bruteforce.
+
 ## References
 
 * https://github.com/kashav/identicon
