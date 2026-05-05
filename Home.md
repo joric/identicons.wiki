@@ -7,7 +7,7 @@ Welcome to the avatars wiki!
 
 Github avatars use MD5 hash (16 bytes) of the string representation of the user ID (not username).
 The generator uses a list of 32 numbers (0–15), each representing one hex digit (nibble) of the MD5 hash.
-Top 6 nibbles are used for the HLS color (12+8+8 bits), bottom 3 nibbles are used for pixels in a 5x5 square, it sets a pixel if the number at offset  [2,1,0,1,2][x] * 5 + y is even. See https://github.com/joric/identicons/blob/main/generate.py
+Top 6 nibbles are used for the HLS color (12+8+8 bits), bottom 3 nibbles are used for pixels in a 5x5 square, pixel is on if the number at offset  [2,1,0,1,2][x] * 5 + y is even. See https://github.com/joric/identicons/blob/main/generate.py
 
 ## Examples
 
