@@ -5,7 +5,7 @@ Welcome to the avatars wiki!
 
 ## TL;DR
 
-GitHub avatars hash the user ID (not username) with MD5 (16 bytes), producing 4-bit nibbles (32 numbers varying from 0 to 15). The top 6 nibbles form an HLS color (12 bits hue, 8 lightness, 8 saturation). The bottom 14 nibbles determine a 5x5 mirrored pattern: a square at (x,y) is drawn if the nibble at position `[2,1,0,1,2][x] * 5 + y` is even. This way we get 15 bits for the bitmap (32768 possible bitmaps) and 24 bits for the color (28-bit HLS scaled down to RGB), so 39 bits of entropy total, about 5 billion avatars.
+GitHub hashes the user ID with MD5, producing 32 nibbles. The first 6 nibbles make an HLS color (12 bits hue, 8 lightness, 8 saturation). The next 14 nibbles define a mirrored 5x5 pattern: draw at (x,y) if nibble at [2,1,0,1,2][x] × 5 + y is even. That is 15 bits for the pattern (32768 shapes) plus 24 bits for the color, totaling 39 bits, or about 5 billion distinct avatars.
 
 ## Examples
 
