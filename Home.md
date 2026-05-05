@@ -9,7 +9,7 @@ GitHub takes the 32-bit user ID, turns it into a string, and hashes it with MD5 
 
 The first 6 nibbles define a color in HLS space: 12 bits for hue, 8 for lightness, and 8 for saturation. The remaining 14 nibbles drive a 5x5 grid mirrored horizontally. A cell at (x,y) is filled if the nibble at index [2,1,0,1,2][x] * 5 + y is even.
 
-That gives 15 independent bits for the mirrored 3x5 pattern, or 32768 possible shapes, plus 24 bits for the color after conversion to RGB.
+That gives 15 independent bits for the mirrored 3x5 pattern, or 32768 possible shapes, plus 24 bits for the color after conversion to RGB, 39 bits of entropy total.
 
 ## Examples
 
