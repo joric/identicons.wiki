@@ -6,7 +6,7 @@ Welcome to the avatars wiki!
 ## TL;DR
 
 Github avatars use MD5 hash (16 bytes) of the string representation of the user ID (not username).
-Top 6 bytes are used for the HLS color, the it looks at a specific hex digit (nibble) from the MD5 hash — specifically the digit at index [2,1,0,1,2][x] * 5 + y - and sets a pixel only if that hex digit is even (0,2,4,6,8,a,c,e). See https://github.com/joric/identicons/blob/main/generate.py
+Top 6 bytes are used for the HLS color, then it looks at a specific hex digit (nibble) from the MD5 hash — specifically the digit at index [2,1,0,1,2][x] * 5 + y - and sets a pixel only if that hex digit is even (0,2,4,6,8,a,c,e). See https://github.com/joric/identicons/blob/main/generate.py
 
 ## Examples
 
