@@ -3,7 +3,7 @@ Welcome to the avatars wiki!
 * Live Demo: https://joric.github.io/identicons/
 * Source code: https://github.com/joric/identicons/
 
-Github avatars use user ID (not username) as a string for the MD5 hash which is then used to determine pattern and colors.
+Github avatars use MD5 hash of the string representation of the user ID (not username).
 
 ## Examples
 
