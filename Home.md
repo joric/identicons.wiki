@@ -5,7 +5,7 @@ Welcome to the avatars wiki!
 
 ## TL;DR
 
-GitHub converts a 32-bit user ID to a string and hashes it with MD5, getting 32 hex numbers (nibbles). The top 6 form an HLS color (12 bits hue, 8 lightness, 8 saturation). The lower 14 define a mirrored 5x5 pattern: draw at (x,y) if nibble at [2,1,0,1,2][x]*5+y is even. That gives 15 bits for the pattern (32768 bitmaps) plus 24 bits for the color, 39 bits of entropy total.
+GitHub converts a 32-bit user ID to a string and hashes it with MD5, getting 32 hex numbers (nibbles). The top 6 form an HLS color (12 bits hue, 8 lightness, 8 saturation). The lower 14 define a mirrored 5x5 pattern: draw at (x,y) if nibble at [2,1,0,1,2][x]*5+y is even. That gives 15 bits for the pattern (32768 bitmaps) plus 24 bits for the color, totaling 39 bits of entropy.
 
 ## Examples
 
