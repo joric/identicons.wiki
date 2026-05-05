@@ -5,7 +5,7 @@ Welcome to the avatars wiki!
 
 ## TL;DR
 
-GitHub hashes the 32-bit user ID (as a string) with MD5, producing 32 4-bit nibbles. The first 6 set an HLS color (12 bits hue, 8 lightness, 8 saturation). The lower 15 form a horizontally mirrored 5x5 grid: draw (x,y) if nibble at [[2,1,0,1,2][x]*5+y] is even.
+GitHub hashes the 32-bit user ID (as a string) with MD5, producing 32 4-bit nibbles. The first 6 set an HLS color (12 bits hue, 8 lightness, 8 saturation). The lower 15 form a horizontally mirrored 3x5 grid: draw (x,y) if nibble at [[2,1,0,1,2][x]*5+y] is even.
 
 ## Examples
 
