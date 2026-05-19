@@ -2,7 +2,7 @@ Welcome to the avatars wiki!
 
 * Live Demo: https://joric.github.io/identicons/
 * Source code: https://github.com/joric/identicons/
-* MD5 finder (1Gh!): https://joric.github.io/identicons/wasm/
+* Wasm MD5 finder (1Gh!): https://joric.github.io/identicons/wasm/
 
 ## TL;DR
 
