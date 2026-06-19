@@ -4,6 +4,8 @@ Welcome to the avatars wiki!
 * Source code: https://github.com/joric/identicons/
 * Wasm MD5 finder: https://joric.github.io/identicons/wasm/ (100 Mh!)
 
+Username is fetched with GitHub API, which is limited to 60 requests per hour, `https://api.github.com/user/${id}`.
+
 ## TL;DR
 
 GitHub hashes the 32-bit user ID (as a string) with MD5, producing 32 4-bit nibbles. The top 6 set an HLS color (12 bits hue, 8 lightness, 8 saturation). The lower 15 form a horizontally mirrored 5x5 bitmap: draw (x,y) if nibble at [[2,1,0,1,2][x]*5+y] is even.
