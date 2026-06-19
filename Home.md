@@ -1,4 +1,4 @@
-Welcome to the avatars wiki!
+Welcome to the identicons wiki!
 
 * Live Demo: https://joric.github.io/identicons/
 * Source code: https://github.com/joric/identicons/
