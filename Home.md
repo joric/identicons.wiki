@@ -30,7 +30,7 @@ The picture is an identicon for user "joric" with id 852547, see user id here ht
 User ID 260864. Original size is 320x320 pixels (there are many sources, e.g. [stackoverflow](https://stackoverflow.com/questions/49103466/how-to-programmatically-determine-if-a-github-account-uses-the-default-profile-p), also see the original [meme](https://www.reddit.com/r/196/comments/zudu8i/competitive_programing_rule/)).
 
 * Original meme on Imgur (975x2048): https://i.imgur.com/dWixB9b.jpg
-* Generator link: https://joric.github.io/identicons/#260864
+* Generator link: https://joric.github.io/identicons/#260864 (this user does not exist, neigbors exist)
 * Unrelated GitHub user: https://github.com/wjhbr/ (id 54293946, created 2019-08-19, picture doesn't match)
 
 I guess someone deleted an account, but saved the picture. If you know details, write me in the [issues](https://github.com/joric/identicons/issues) section.
