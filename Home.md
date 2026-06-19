@@ -2,7 +2,7 @@ Welcome to the avatars wiki!
 
 * Live Demo: https://joric.github.io/identicons/
 * Source code: https://github.com/joric/identicons/
-* Wasm MD5 finder: https://joric.github.io/identicons/wasm/ (100 Mh!)
+* Wasm MD5 finder: https://joric.github.io/identicons/wasm/ 
 
 ## TL;DR
 
@@ -12,7 +12,7 @@ GitHub hashes the 32-bit user ID (as a string) with MD5, producing 32 4-bit nibb
 
 * Click `Get Name` to fetch User Name by User ID (limited to 60 requests per hour, `https://api.github.com/user/${id}`).
 * Type User ID to generate picture (free), or type User Name and click `Get User ID` to fetch User ID by User Name (limited).
-* Click on the picture to upload new picture and find user id by image (free, uses WASM finder, ~100 Mh)
+* Click on the picture to upload new picture and find user id by image (free, uses WASM MD5 finder, ~100 Mh)
 
 ## Examples
 
