@@ -27,7 +27,7 @@ The picture is an identicon for user "joric" with id 852547, see user id here ht
 
 ![](https://i.sstatic.net/frlIf.png)
 
-User ID 260864 (deleted). Original size is 320x320 pixels (there are many sources, e.g. [stackoverflow](https://stackoverflow.com/questions/49103466/how-to-programmatically-determine-if-a-github-account-uses-the-default-profile-p), also see the original [meme](https://www.reddit.com/r/196/comments/zudu8i/competitive_programing_rule/)).
+User ID 260864 (deleted). Original size is 320x320 px (many sources, e.g. [stackoverflow](https://stackoverflow.com/questions/49103466/how-to-programmatically-determine-if-a-github-account-uses-the-default-profile-p), also see the original [meme](https://www.reddit.com/r/196/comments/zudu8i/competitive_programing_rule/)).
 
 * Original meme on Imgur (975x2048): https://i.imgur.com/dWixB9b.jpg
 * Generator link: https://joric.github.io/identicons/#260864 (this user does not exist, neigbors exist)
