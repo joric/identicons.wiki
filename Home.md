@@ -31,7 +31,7 @@ User ID 260864 (deleted). Original size is 320x320 px (many sources, e.g. [stack
 
 * Original meme on Imgur (975x2048): https://i.imgur.com/dWixB9b.jpg
 * Generator link: https://joric.github.io/identicons/#260864 (this user does not exist, neigbors exist)
-* Unrelated GitHub user: https://github.com/wjhbr/ (id 54293946, created 2019-08-19, picture doesn't match)
+* Unrelated GitHub user: https://github.com/wjhbr/ (id 54293946, created 2019-08-19, real picture doesn't match)
 
 I guess someone deleted an account, but saved the picture. If you know details, write me in the [issues](https://github.com/joric/identicons/issues) section.
 
