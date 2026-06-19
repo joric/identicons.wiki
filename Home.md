@@ -10,9 +10,9 @@ GitHub hashes the 32-bit user ID (as a string) with MD5, producing 32 4-bit nibb
 
 ## Usage
 
-* Click `Get Name` to fetch User Name by User ID (limited to 60 requests per hour, `https://api.github.com/user/${id}`).
-* Type User ID to generate picture (free), or type User Name and click `Get User ID` to fetch User ID by User Name (limited).
-* Click on the picture to upload new picture and find user id by image (uses WASM MD5 finder, 300M users, ~100 Mh).
+* Click `Get Name` to fetch User Name by UserID (limited to 60 requests per hour, `https://api.github.com/user/${id}`).
+* Type UserID to generate picture (free), or type Username and click `Get User ID` to fetch UserID by Username.
+* Click on the picture to upload new picture and find UserID by image (uses WASM MD5 finder, 300M users, ~100 Mh).
 
 ## Examples
 
