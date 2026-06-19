@@ -10,9 +10,9 @@ GitHub hashes the 32-bit user ID (as a string) with MD5, producing 32 4-bit nibb
 
 ## Usage
 
-* Type user id to generate picture.
+* Click `GetName` to fetch username by user id (limited to 60 requests per hour, `https://api.github.com/user/${id}`).
+* Click `Get User ID` to fetch user id by username (same limits).
 * Click on the picture to upload new picture and find user id by image.
-* Fetch username by user id (GitHub API is limited to 60 requests per hour, `https://api.github.com/user/${id}`)
 
 ## Examples
 
