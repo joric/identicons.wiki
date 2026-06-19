@@ -42,6 +42,9 @@ Github identicons are 15 bits (5 rows, 3 columns), so 32768, ignoring the color.
 * Bruteforce script to find picture ID: https://gist.github.com/joric/ecf4c6f3c6fe06bbe2cbfcf60d0f42ab
 * Original identicons script: https://github.com/joric/identicons/blob/main/generate.py
 * Wasm MD5 finder: https://joric.github.io/identicons/wasm/
+
+### Misc
+
 * https://github.com/kashav/identicon
 * https://github.com/stewartlord/identicon.js
 * https://github.com/Scientificmagic/identicon
