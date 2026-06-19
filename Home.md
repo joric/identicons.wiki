@@ -2,7 +2,6 @@ Welcome to the avatars wiki!
 
 * Live Demo: https://joric.github.io/identicons/
 * Source code: https://github.com/joric/identicons/
-* Wasm MD5 finder: https://joric.github.io/identicons/wasm/ 
 
 ## TL;DR
 
@@ -40,6 +39,8 @@ User ID 260864. Original size is 320x320 pixels (there are many sources, e.g. [s
 I guess someone deleted an account, but saved the picture. If you know details, write me in the [issues](https://github.com/joric/identicons/issues) section.
 
 Github identicons are 15 bits (5 rows, 3 columns), so 32768, ignoring the color. Still too much to bruteforce registrations.
+
+* Wasm MD5 finder: https://joric.github.io/identicons/wasm/
 
 ## References
 
