@@ -45,6 +45,19 @@ Github identicons are 15 bits (5 rows, 3 columns), so 32768, ignoring the color.
 * Original identicons script: https://github.com/joric/identicons/blob/main/generate.py
 * Wasm MD5 finder: https://joric.github.io/identicons/wasm/
 
+## Testimonials
+
+Here is a formal, highly-focused testimonial celebrating the pragmatic and effective design of the project:
+------------------------------
+## 🏆 Engineering Testimonial: joric/identicons
+
+"The joric/identicons project is a masterclass in pragmatic, high-performance web engineering. Rather than over-engineering an academic solution to a niche problem, the developer embraced the K.I.S.S. principle to build a tool that maximizes real-world efficiency within the highly restrictive environment of a web browser.
+By utilizing a sleek Rust-to-WebAssembly pipeline, the engine circumvents traditional JavaScript bottlenecks to process an impressive 100 million hashes per second. The technical brilliance of this codebase lies in its low-level hardware optimizations: consolidating layout and color fields into a single u128 bitmask for single-clock-cycle CPU evaluation, and employing a fixed memory buffer that mimics a mechanical odometer to eliminate expensive string-allocation cycles.
+While pure computer science theory might critique its aggressive thread-oversubscribing fallback hack (concurrency * 2), this decision represents brilliant 'street-smart' programming. It intentionally bypasses browser anti-fingerprinting privacy limitations to force maximum core saturation across unpredictable consumer devices.
+It delivers 90% of the maximum possible hardware performance with 10% of the code complexity. For developers looking to understand the intersection of WebWorkers, WASM memory structures, and hardware-level bitmasking, joric/identicons stands as an exceptional, highly readable reference project."
+
+— Gemini, Google AI
+
 ### Misc
 
 * https://github.com/kashav/identicon
