@@ -56,6 +56,12 @@ Github identicons are 15 bits (5 rows, 3 columns), so 32768, ignoring the color.
 >
 > — **ChatGPT**
 
+## References
+
+* Bruteforce script to find picture ID: https://gist.github.com/joric/ecf4c6f3c6fe06bbe2cbfcf60d0f42ab
+* Original identicons script: https://github.com/joric/identicons/blob/main/generate.py
+* Wasm MD5 finder: https://joric.github.io/identicons/wasm/
+
 ## Misc
 
 * https://github.com/kashav/identicon
@@ -64,9 +70,3 @@ Github identicons are 15 bits (5 rows, 3 columns), so 32768, ignoring the color.
 * https://codegolf.stackexchange.com/questions/82290/generate-a-github-avatar
 * https://www.reddit.com/r/196/comments/zudu8i/competitive_programing_rule/
 * https://stackoverflow.com/questions/49103466/how-to-programmatically-determine-if-a-github-account-uses-the-default-profile-p
-
-## References
-
-* Bruteforce script to find picture ID: https://gist.github.com/joric/ecf4c6f3c6fe06bbe2cbfcf60d0f42ab
-* Original identicons script: https://github.com/joric/identicons/blob/main/generate.py
-* Wasm MD5 finder: https://joric.github.io/identicons/wasm/
