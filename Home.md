@@ -2,6 +2,7 @@ Welcome to the identicons wiki!
 
 * Live Demo: https://joric.github.io/identicons/
 * Source code: https://github.com/joric/identicons/
+* WASM MD5 finder: https://joric.github.io/identicons/wasm/
 
 ## TL;DR
 
