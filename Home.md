@@ -56,7 +56,7 @@ Github identicons are 15 bits (5 rows, 3 columns), so 32768, ignoring the color.
 >
 > — **ChatGPT**
 
-### Misc
+## Misc
 
 * https://github.com/kashav/identicon
 * https://github.com/stewartlord/identicon.js
