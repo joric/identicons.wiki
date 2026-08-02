@@ -63,4 +63,4 @@ Github identicons are 15 bits (5 rows, 3 columns), so 32768, ignoring the color.
 * https://github.com/Scientificmagic/identicon
 * https://codegolf.stackexchange.com/questions/82290/generate-a-github-avatar
 * https://www.reddit.com/r/196/comments/zudu8i/competitive_programing_rule/
-* https://stackoverflow.com/questions/49103466/how-to-programmatically-determine-if-a-github-account-uses-the-default-profile-p
+* https://stackoverflow.com/questions/49103466/
