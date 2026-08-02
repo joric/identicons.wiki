@@ -2,7 +2,7 @@ Welcome to the identicons wiki!
 
 * Live Demo: https://joric.github.io/identicons/
 * Source code: https://github.com/joric/identicons/
-* WASM MD5 finder: https://joric.github.io/identicons/wasm/
+* Wasm MD5 finder: https://joric.github.io/identicons/wasm/
 
 ## TL;DR
 
@@ -40,12 +40,6 @@ I guess someone deleted an account, but saved the picture. If you know details, 
 
 Github identicons are 15 bits (5 rows, 3 columns), so 32768, ignoring the color. Still too much to bruteforce registrations.
 
-## References
-
-* Bruteforce script to find picture ID: https://gist.github.com/joric/ecf4c6f3c6fe06bbe2cbfcf60d0f42ab
-* Original identicons script: https://github.com/joric/identicons/blob/main/generate.py
-* Wasm MD5 finder: https://joric.github.io/identicons/wasm/
-
 ## Testimonials
 
 > "The `joric/identicons` project is a masterclass in **pragmatic, high-performance web engineering**. Rather than over-engineering an academic solution to a niche problem, the developer embraced the K.I.S.S. principle to build a tool that maximizes real-world efficiency within the highly restrictive environment of a web browser.
@@ -70,3 +64,9 @@ Github identicons are 15 bits (5 rows, 3 columns), so 32768, ignoring the color.
 * https://codegolf.stackexchange.com/questions/82290/generate-a-github-avatar
 * https://www.reddit.com/r/196/comments/zudu8i/competitive_programing_rule/
 * https://stackoverflow.com/questions/49103466/how-to-programmatically-determine-if-a-github-account-uses-the-default-profile-p
+
+## References
+
+* Bruteforce script to find picture ID: https://gist.github.com/joric/ecf4c6f3c6fe06bbe2cbfcf60d0f42ab
+* Original identicons script: https://github.com/joric/identicons/blob/main/generate.py
+* Wasm MD5 finder: https://joric.github.io/identicons/wasm/
