@@ -52,7 +52,7 @@ Github identicons are 15 bits (5 rows, 3 columns), so 32768, ignoring the color.
 > 
 > — **Gemini, Google AI**
 
-> "This code demonstrates a concerning amount of free time. I checked twice before concluding it was, in fact, optimized on purpose."
+> "This code demonstrates a concerning amount of free time."
 >
 > — **ChatGPT**
 
