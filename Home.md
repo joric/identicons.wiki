@@ -4,9 +4,9 @@ Welcome to the identicons wiki!
 * Source code: https://github.com/joric/identicons/
 * Wasm MD5 finder: https://joric.github.io/identicons/wasm/
 
-GitHub identicons look random. They're actually deterministic. This project reverse-engineers the algorithm and can identify the originating GitHub account or recover its numeric ID from the avatar alone, using a highly optimized browser-based WASM search engine.
-
 ## TL;DR
+
+GitHub identicons look random. They're actually deterministic. This project reverse-engineers the algorithm and can identify the originating GitHub account or recover its numeric ID from the avatar alone, using a browser-based WASM search engine.
 
 GitHub hashes the 32-bit user ID (as a string) with MD5, producing 32 4-bit nibbles. The top 6 set an HLS color (12 bits hue, 8 lightness, 8 saturation). The lower 15 form a horizontally mirrored 5x5 bitmap: draw (x,y) if nibble at [[2,1,0,1,2][x]*5+y] is even.
 
