@@ -1,10 +1,10 @@
 Welcome to the identicons wiki!
 
-GitHub identicons look random. They're actually deterministic. This project reverse-engineers the algorithm and can identify the originating GitHub account or recover its numeric ID from the avatar alone, using a browser-based search engine.
-
 * Live Demo: https://joric.github.io/identicons/
 * Source code: https://github.com/joric/identicons/
 * Wasm MD5 finder: https://joric.github.io/identicons/wasm/
+
+GitHub identicons look random. They're actually deterministic. This project reverse-engineers the algorithm and can identify the originating GitHub account or recover its numeric ID from the avatar alone, using a browser-based search engine.
 
 ## TL;DR
 
