@@ -16,7 +16,7 @@ GitHub hashes the 32-bit user ID (as a string) with MD5, producing 32 4-bit nibb
 * Type User ID to generate picture (instant), type Username and press Enter (or click refresh) to fetch User ID by Username.
 * Upload or edit picture and click Image Search to find User ID by image (runs WASM MD5 finder, 300M+ users, ~100 Mh).
 * Fetch exact Largest User ID in Settings (uses binary search `https://api.github.com/users?since={id}&per_page={count}`).
-* Edit target and mask for custom search (you can't search for arbitrary parity without specifying both mask and target).
+* Edit target and mask for custom search (you can't search for the specific parity without specifying both mask and target).
 
 ## Examples
 
