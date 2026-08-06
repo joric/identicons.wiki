@@ -6,19 +6,17 @@ Welcome to the identicons wiki!
 
 GitHub identicons look random. They're actually deterministic. This project reverse-engineers the algorithm and can identify the originating GitHub account or recover its numeric ID from the avatar alone, using a browser-based WASM search engine.
 
+## TL;DR
+
+GitHub hashes the 32-bit user ID (as a string) with MD5, producing 32 4-bit nibbles. The top 6 set an HLS color (12 bits hue, 8 lightness, 8 saturation). The lower 15 form a horizontally mirrored 5x5 bitmap: draw (x,y) if nibble at [[2,1,0,1,2][x]*5+y] is even.
+
 ## Usage
 
 * Click `Fetch Username` to fetch Username by User ID (limited to 60 requests a hour, `https://api.github.com/user/${id}`).
 * Type User ID to generate picture (instant), type Username and press Enter (or click refresh) to fetch User ID by Username.
 * Upload or edit picture and click Image Search to find User ID by image (runs WASM MD5 finder, 300M+ users, ~100 Mh).
 * Fetch precise Largest User ID if needed, uses binary search `https://api.github.com/users?since={id}&per_page={count}`.
-* Specify mask and target in Options for the custom search.
-
-## TL;DR
-
-GitHub hashes the 32-bit user ID (as a string) with MD5, producing 32 4-bit nibbles. The top 6 set an HLS color (12 bits hue, 8 lightness, 8 saturation). The lower 15 form a horizontally mirrored 5x5 bitmap: draw (x,y) if nibble at [[2,1,0,1,2][x]*5+y] is even.
-
-For the MD5 finder, mask selects which bits are checked, while target specifies whether each must be 0 or 1, such as for even or odd nibbles. Therefore, both mask and target are required.
+* Specify mask and target in Options for the custom search (to search for parity, both mask and target are required).
 
 ## Examples
 
